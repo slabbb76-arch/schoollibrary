@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">School Library</string>
+    <string name="title_catalog">Каталог</string>
+    <string name="title_search">Поиск</string>
+    <string name="title_profile">Профиль</string>
+    <string name="title_admin">Админ</string>
+
+    <!-- Новые строки для учителей -->
+    <string name="teacher_login_title">Вход для учителей</string>
+    <string name="teacher_login_button">Вход для учителей</string>
+    <string name="teacher_login_hint">Логин учителя</string>
+    <string name="teacher_welcome">Добро пожаловать, учитель!</string>
+    <string name="invalid_teacher_credentials">Неверный логин или пароль учителя</string>
+    <string name="not_a_teacher_account">Этот аккаунт не предназначен для входа учителя</string>
+
+    <!-- Для отображения ролей -->
+    <string name="role_student">Студент</string>
+    <string name="role_teacher">Учитель</string>
+    <string name="role_admin">Администратор</string>
+    <string name="role_librarian">Библиотекарь</string>
+
+    <!-- Статусы пользователей -->
+    <string name="status_active">Активный</string>
+    <string name="status_archived">В архиве</string>
+    <string name="status_deleted">Удален</string>
+
+    <!-- Кнопки управления пользователями -->
+    <string name="button_edit">Редактировать</string>
+    <string name="button_archive">Архивировать</string>
+    <string name="button_restore">Восстановить</string>
+    <string name="button_delete">Удалить</string>
+    <string name="button_cannot_archive">Нельзя архивировать</string>
+
+    <!-- Диалоги архивации -->
+    <string name="archive_title">Архивировать студента</string>
+    <string name="archive_message">Вы уверены, что хотите архивировать этого студента?\n\nЭто действие:\n• Сделает студента неактивным\n• Сохранит все данные студента\n• Студент не сможет войти в систему</string>
+
+    <string name="restore_title">Восстановить студента</string>
+    <string name="restore_message">Вы уверены, что хотите восстановить этого студента из архива?\n\nЭто действие:\n• Сделает студента активным\n• Студент сможет снова войти в систему</string>
+
+    <string name="delete_title">Удалить студента</string>
+    <string name="delete_message">ВНИМАНИЕ: Это действие окончательное!\n\nВы уверены, что хотите удалить этого студента из архива?\n\nЭто действие:\n• Удалит студента из базы данных\n• Все данные будут безвозвратно утеряны\n• Действие нельзя отменить</string>
+
+    <!-- Управление пользователями -->
+    <string name="user_management_title">Управление пользователями</string>
+    <string name="archive_management_title">Архив студентов</string>
+    <string name="show_active">Активные</string>
+    <string name="show_archived">Архив</string>
+    <string name="add_user">Добавить пользователя</string>
+    <string name="search_users">Поиск по имени, ID или группе</string>
+
+    <!-- Новый учебный год -->
+    <string name="new_academic_year">Новый учебный год</string>
+    <string name="archived_students">Архив студентов</string>
+    <string name="new_year_confirmation_title">Новый учебный год</string>
+    <string name="new_year_confirmation_message">Вы уверены, что хотите начать новый учебный год?\n\nЭто действие:\n• Увеличит курс всех активных студентов на 1\n• Максимальный курс: 4 (после этого студент архивируется)\n• Действие нельзя отменить</string>
+    <string name="start_new_year">Начать новый год</string>
+    <string name="cancel">Отмена</string>
+    <string name="new_year_success">Учебный год успешно начат!\n\nОбновлено студентов: %1$d\nВыпустилось студентов: %2$d</string>
+    <string name="new_year_no_students">Не удалось обновить курсы студентов. Возможно, нет студентов в системе.</string>
+
+    <!-- Сообщения -->
+    <string name="student_archived_success">Студент успешно архивирован</string>
+    <string name="student_restored_success">Студент успешно восстановлен</string>
+    <string name="student_deleted_success">Студент удален</string>
+    <string name="operation_error">Ошибка операции</string>
+    <string name="archive_empty">Архив пуст</string>
+    <string name="no_active_users">Нет активных пользователей</string>
+    <string name="users_not_found">Пользователи не найдены</string>
+</resources>

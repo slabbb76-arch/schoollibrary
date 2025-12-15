@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+    This file specifies which files to include in a full app backup.
+    By default, Android backs up almost all app data.
+    For more info, see https://developer.android.com/guide/topics/data/autobackup
+    -->
+</full-backup-content>

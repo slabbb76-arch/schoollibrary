@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <TextView
+        android:id="@+id/tvAdminBookTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Книга: Название"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvAdminUserName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Пользователь: ID 1"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/tvAdminBookTitle"
+        app:layout_constraintStart_toStartOf="@id/tvAdminBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvAdminBookTitle" />
+
+    <TextView
+        android:id="@+id/tvAdminReservationDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Дата: 01.01.2023 12:00"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/tvAdminBookTitle"
+        app:layout_constraintStart_toStartOf="@id/tvAdminBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvAdminUserName" />
+
+    <TextView
+        android:id="@+id/tvAdminStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Статус: Забронирована"
+        android:textSize="14sp"
+        android:textColor="@color/blue"
+        app:layout_constraintStart_toStartOf="@id/tvAdminBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvAdminReservationDate" />
+
+    <TextView
+        android:id="@+id/tvCopyInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Копия: 001"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        app:layout_constraintStart_toStartOf="@id/tvAdminBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvAdminStatus" />
+
+    <Spinner
+        android:id="@+id/spinnerStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toStartOf="@+id/btnApplyStatus"
+        app:layout_constraintStart_toStartOf="@id/tvAdminBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvCopyInfo" />
+
+    <Button
+        android:id="@+id/btnApplyStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="Применить"
+        app:layout_constraintBaseline_toBaselineOf="@id/spinnerStatus"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/spinnerStatus" />
+
+    <Button
+        android:id="@+id/btnDeleteReservation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Удалить"
+        android:backgroundTint="@color/red"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinnerStatus" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

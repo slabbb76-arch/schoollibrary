@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@+id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.schoollibrary.fragment.HomeFragment"
+        android:label="Главная"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_studentLoginFragment"
+            app:destination="@+id/studentLoginFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_adminLoginFragment"
+            app:destination="@+id/adminLoginFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_teacherLoginFragment"
+            app:destination="@+id/teacherLoginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/studentLoginFragment"
+        android:name="com.schoollibrary.fragment.StudentLoginFragment"
+        android:label="Вход студента"
+        tools:layout="@layout/fragment_student_login">
+        <action
+            android:id="@+id/action_studentLoginFragment_to_homeFragment"
+            app:destination="@+id/homeFragment"
+            app:popUpTo="@+id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/adminLoginFragment"
+        android:name="com.schoollibrary.fragment.AdminLoginFragment"
+        android:label="Вход администратора"
+        tools:layout="@layout/fragment_admin_login">
+        <action
+            android:id="@+id/action_adminLoginFragment_to_homeFragment"
+            app:destination="@+id/homeFragment"
+            app:popUpTo="@+id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/teacherLoginFragment"
+        android:name="com.schoollibrary.fragment.TeacherLoginFragment"
+        android:label="Вход учителя"
+        tools:layout="@layout/fragment_teacher_login">
+        <action
+            android:id="@+id/action_teacherLoginFragment_to_homeFragment"
+            app:destination="@+id/homeFragment"
+            app:popUpTo="@+id/homeFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_catalog"
+        android:name="com.schoollibrary.fragment.CatalogFragment"
+        android:label="Каталог"
+        tools:layout="@layout/fragment_catalog" />
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.schoollibrary.fragment.SearchFragment"
+        android:label="Поиск"
+        tools:layout="@layout/fragment_search" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.schoollibrary.fragment.ProfileFragment"
+        android:label="Профиль"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/navigation_admin"
+        android:name="com.schoollibrary.fragment.AdminFragment"
+        android:label="Администрирование"
+        tools:layout="@layout/fragment_admin_menu">
+        <action
+            android:id="@+id/action_adminFragment_to_reservationsManagementFragment"
+            app:destination="@+id/reservationsManagementFragment" />
+        <action
+            android:id="@+id/action_adminFragment_to_userManagementFragment"
+            app:destination="@+id/userManagementFragment" />
+        <action
+            android:id="@+id/action_adminFragment_to_booksManagementFragment"
+            app:destination="@+id/booksManagementFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reservationsManagementFragment"
+        android:name="com.schoollibrary.fragment.ReservationsManagementFragment"
+        android:label="Управление бронированиями"
+        tools:layout="@layout/fragment_reservations_management">
+        <action
+            android:id="@+id/action_reservationsManagementFragment_to_adminFragment"
+            app:destination="@+id/navigation_admin"
+            app:popUpTo="@+id/navigation_admin" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/userManagementFragment"
+        android:name="com.schoollibrary.fragment.UserManagementFragment"
+        android:label="Управление пользователями"
+        tools:layout="@layout/fragment_user_management">
+        <action
+            android:id="@+id/action_userManagementFragment_to_adminFragment"
+            app:destination="@+id/navigation_admin"
+            app:popUpTo="@+id/navigation_admin" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/booksManagementFragment"
+        android:name="com.schoollibrary.fragment.BooksManagementFragment"
+        android:label="Управление книгами"
+        tools:layout="@layout/fragment_books_management">
+        <action
+            android:id="@+id/action_booksManagementFragment_to_adminFragment"
+            app:destination="@+id/navigation_admin"
+            app:popUpTo="@+id/navigation_admin" />
+    </fragment>
+
+</navigation>

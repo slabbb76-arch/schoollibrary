@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="primary_500">#FFC7B08C</color>
+    <color name="primary_700">#FF9F8470</color>
+    <color name="accent_500">#FF81B950</color>
+
+    <!-- Нейтральные цвета -->
+    <color name="neutral_400">#FF555555</color>
+
+    <!-- Текст -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_hint">#FF808080</color>
+    <color name="text_on_primary">#FF000000</color>
+
+    <!-- Фоны -->
+    <color name="background">#FF121212</color>
+</resources>

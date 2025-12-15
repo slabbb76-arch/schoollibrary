@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основная цветовая палитра (светлая/кремовая) -->
+    <color name="primary_50">#FFFAF7F2</color> <!-- Светло-кремовый -->
+    <color name="primary_100">#FFF5EEE4</color>
+    <color name="primary_200">#FFE8DBCD</color>
+    <color name="primary_300">#FFDBC8B6</color> <!-- Основной кремовый -->
+    <color name="primary_400">#FFD1BCA1</color>
+    <color name="primary_500">#FFC7B08C</color> <!-- Основной цвет -->
+    <color name="primary_600">#FFB39A7E</color>
+    <color name="primary_700">#FF9F8470</color>
+    <color name="primary_800">#FF8B6E62</color>
+    <color name="primary_900">#FF775854</color>
+
+    <!-- Вторичный цвет (мягкий голубой) -->
+    <color name="secondary_50">#FFF0F7FA</color>
+    <color name="secondary_100">#FFE1F0F5</color>
+    <color name="secondary_200">#FFC3E1EB</color>
+    <color name="secondary_300">#FFA5D2E1</color>
+    <color name="secondary_400">#FF87C3D7</color>
+    <color name="secondary_500">#FF69B4CD</color> <!-- Основной вторичный -->
+    <color name="secondary_600">#FF5A9CB7</color>
+    <color name="secondary_700">#FF4B84A1</color>
+    <color name="secondary_800">#FF3C6C8B</color>
+    <color name="secondary_900">#FF2D5475</color>
+
+    <!-- Акцентный цвет (мягкий зелёный) -->
+    <color name="accent_50">#FFF2F8ED</color>
+    <color name="accent_100">#FFE5F1DC</color>
+    <color name="accent_200">#FFCCE3B9</color>
+    <color name="accent_300">#FFB3D596</color>
+    <color name="accent_400">#FF9AC773</color>
+    <color name="accent_500">#FF81B950</color> <!-- Основной акцент -->
+    <color name="accent_600">#FF6FA146</color>
+    <color name="accent_700">#FF5D893C</color>
+    <color name="accent_800">#FF4B7132</color>
+    <color name="accent_900">#FF395928</color>
+
+    <!-- Нейтральные цвета -->
+    <color name="neutral_50">#FFFAFAFA</color>
+    <color name="neutral_100">#FFF5F5F5</color>
+    <color name="neutral_200">#FFEEEEEE</color>
+    <color name="neutral_300">#FFE0E0E0</color>
+    <color name="neutral_400">#FFBDBDBD</color>
+    <color name="neutral_500">#FF9E9E9E</color>
+    <color name="neutral_600">#FF757575</color>
+    <color name="neutral_700">#FF616161</color>
+    <color name="neutral_800">#FF424242</color>
+    <color name="neutral_900">#FF212121</color>
+
+    <!-- Цвета для поверхностей -->
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">@color/primary_50</color>
+    <color name="background">@color/primary_50</color>
+    <color name="on_surface">@color/neutral_900</color>
+    <color name="on_surface_variant">@color/neutral_700</color>
+
+    <!-- Цвета для статусов -->
+    <color name="status_active">@color/accent_500</color>
+    <color name="status_archived">@color/primary_500</color>
+    <color name="status_deleted">#FFEF5350</color>
+    <color name="status_pending">#FFFFB74D</color>
+    <color name="status_completed">@color/accent_600</color>
+
+    <!-- Цвета для текста -->
+    <color name="text_primary">@color/neutral_900</color>
+    <color name="text_secondary">@color/neutral_700</color>
+    <color name="text_hint">@color/neutral_500</color>
+    <color name="text_disabled">@color/neutral_400</color>
+    <color name="text_on_primary">@color/neutral_50</color>
+    <color name="text_on_secondary">@color/neutral_50</color>
+
+    <!-- Функциональные цвета -->
+    <color name="error">#FFD32F2F</color>
+    <color name="error_container">#FFF9DEDC</color>
+    <color name="success">#2E7D32</color>
+    <color name="warning">#FF6F00</color>
+    <color name="info">@color/secondary_500</color>
+
+    <!-- Градиенты -->
+    <color name="gradient_start">@color/primary_300</color>
+    <color name="gradient_end">@color/secondary_300</color>
+
+    <!-- Тени -->
+    <color name="shadow_low">#1A000000</color>
+    <color name="shadow_medium">#33000000</color>
+    <color name="shadow_high">#66000000</color>
+
+    <!-- Совместимость со старыми именами -->
+    <color name="purple_200">@color/secondary_200</color>
+    <color name="purple_500">@color/primary_500</color>
+    <color name="purple_700">@color/primary_700</color>
+    <color name="teal_200">@color/accent_200</color>
+    <color name="teal_700">@color/accent_700</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">@color/secondary_500</color>
+    <color name="green">@color/accent_500</color>
+    <color name="red">@color/error</color>
+    <color name="orange">#FFFF9800</color>
+    <color name="colorSecondary">@color/secondary_500</color>
+    <color name="colorPrimary">@color/primary_500</color>
+    <color name="colorPrimaryDark">@color/primary_700</color>
+    <color name="colorAccent">@color/accent_500</color>
+</resources>

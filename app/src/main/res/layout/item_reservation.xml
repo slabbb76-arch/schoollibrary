@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <TextView
+        android:id="@+id/tvReservationBookTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Название книги"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvReservationDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Дата: 01.01.2023"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/tvReservationBookTitle"
+        app:layout_constraintStart_toStartOf="@id/tvReservationBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvReservationBookTitle" />
+
+    <TextView
+        android:id="@+id/tvReservationStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Статус: Забронирована"
+        android:textColor="@color/blue"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tvReservationBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvReservationDate" />
+
+    <TextView
+        android:id="@+id/tvCopyNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Копия: 001"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/tvReservationBookTitle"
+        app:layout_constraintTop_toBottomOf="@id/tvReservationStatus" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

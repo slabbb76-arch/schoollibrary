@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background">
+
+    <Button
+        android:id="@+id/btnManageReservations"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Управление бронированиями"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnManageUsers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Управление пользователями"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnManageBooks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Управление книгами"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnArchivedStudents"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Архив студентов"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnNewAcademicYear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Новый учебный год"
+        android:padding="16dp" />
+
+</LinearLayout>
